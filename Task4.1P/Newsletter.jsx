@@ -20,13 +20,13 @@ export default function Newsletter() {
       const data = await response.json();
 
       if (response.ok) {
-        setMessage(`✅ ${data.message}`);
+        setMessage(` ${data.message}`);
         setEmail("");
       } else {
-        setMessage(`❌ Subscription failed: ${data.error || "Unknown error"}`);
+        setMessage(` Subscription failed: ${data.error || "Unknown error"}`);
       }
     } catch (error) {
-      setMessage("⚠️ Error connecting to server.");
+      setMessage(" Error connecting to server.");
       console.error("Frontend error:", error);
     }
   };
