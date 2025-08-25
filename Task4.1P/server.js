@@ -7,15 +7,12 @@ const cors = require('cors');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Set SendGrid API key
 sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 
-// Middleware
 app.use(cors()); 
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
-// ✅ API ROUTES FIRST
 app.post('/subscribe', async (req, res) => {
   const email = (req.body.email || '').trim();
 
@@ -26,7 +23,7 @@ app.post('/subscribe', async (req, res) => {
   try {
     const msg = {
       to: email,
-      from: 'kapish4817.se24@chitkara.edu.in', // MUST be verified in SendGrid
+      from: 'kapish4817.se24@chitkara.edu.in',
       subject: 'Welcome to Deakin University!',
       text: 'Thanks for subscribing to Deakin University. We are pleased to have you here.',
       html: `
@@ -44,15 +41,12 @@ app.post('/subscribe', async (req, res) => {
   }
 });
 
-// ✅ STATIC FILES LAST
 app.use(express.static(path.join(__dirname, 'public')));
 
-// Root route
 app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'email.html'));
 });
 
-// Start server
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
