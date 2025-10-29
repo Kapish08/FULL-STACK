@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: #f8f4ec;
+  color: #3c3c3c;
+}
+
+/* ----- Page Layout ----- */
+.editor-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* ----- Header ----- */
+.editor-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  background: #ffffffd6;
+  padding: 1.5rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(160, 140, 110, 0.15);
+  backdrop-filter: blur(6px);
+}
+
+.editor-header h1 {
+  font-size: 2rem;
+  color: #2f4f2f;
+  margin-bottom: 0.5rem;
+}
+
+.editor-header p {
+  color: #5a5a5a;
+  font-size: 1rem;
+}
+
+/* ----- Shell Layout ----- */
+.editor-shell {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  gap: 2rem;
+  justify-content: center;
+}
+
+/* ----- Editor / Preview Panes ----- */
+.editor-pane {
+  flex: 1;
+  background: #ffffffc9;
+  padding: 1.5rem;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(130, 110, 90, 0.15);
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(4px);
+  transition: transform 0.3s ease;
+}
+
+.editor-pane:hover {
+  transform: translateY(-4px);
+}
+
+.editor-pane h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #2f4f2f;
+}
+
+/* ----- CodeMirror Editor ----- */
+.editor-area {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.08);
+}
+
+.CodeMirror {
+  height: 60vh !important;
+  font-family: "Fira Code", monospace;
+  font-size: 0.95rem;
+}
+
+/* ----- Preview Pane ----- */
+.preview-area {
+  flex: 1;
+  background: #fdfcf8;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  overflow-y: auto;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.08);
+}
+
+.preview-area h1,
+.preview-area h2,
+.preview-area h3 {
+  color: #2f4f2f;
+}
+
+.preview-area p {
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+.preview-area strong {
+  color: #3b6f57;
+}
+
+/* ----- Responsive Design ----- */
+@media (max-width: 768px) {
+  .editor-shell {
+    flex-direction: column;
+  }
+
+  .editor-pane {
+    width: 100%;
+  }
+
+  .CodeMirror {
+    height: 50vh !important;
+  }
+}
