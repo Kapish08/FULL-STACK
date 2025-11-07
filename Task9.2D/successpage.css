@@ -1,0 +1,492 @@
+.success-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+  transition: background-color 0.4s ease;
+  color: #2f3e2f;
+}
+
+/* 🌟 Premium banner at the top */
+.premium-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(90deg, #506e57, #7ca57e);
+  color: #ffffff;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.close-banner {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.close-banner:hover {
+  transform: scale(1.2);
+}
+
+/* 💳 Success card */
+.success-card {
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  margin-top: 5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.success-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 🎉 Headings and text */
+.title {
+  color: #324d3b;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.message {
+  color: #4f5d4f;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+/* 🌿 Features section */
+.features-section {
+  background-color: #f5f0e6;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e6dccf;
+  text-align: left;
+}
+
+.features-section h2 {
+  color: #324d3b;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.features-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-section li {
+  padding: 0.4rem 0;
+  color: #4f5d4f;
+  font-size: 0.95rem;
+}
+
+/* 🧩 Customization section */
+.customization-section {
+  background-color: #f9f9f7;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.customization-section h3 {
+  color: #324d3b;
+  margin-bottom: 1rem;
+}
+
+.control {
+  margin-bottom: 1rem;
+}
+
+.control label {
+  font-weight: 600;
+  color: #324d3b;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* 🎨 Theme palette buttons */
+.theme-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.theme-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-btn.active {
+  border-color: #324d3b;
+  transform: scale(1.1);
+}
+
+.theme-btn:hover {
+  opacity: 0.8;
+}
+
+/* Font selector and inputs */
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #b0b0b0;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: 0.3s ease;
+}
+
+select:focus,
+input[type="text"]:focus {
+  border-color: #324d3b;
+  box-shadow: 0 0 6px rgba(80, 110, 87, 0.3);
+  outline: none;
+}
+
+/* Banner controls */
+.banner-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-secondary {
+  background-color: #5b7b5a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #2f4a36;
+}
+
+/* 💬 Preview message */
+.preview-message {
+  background-color: #e8f5e9;
+  border: 1px solid #cde0cf;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #324d3b;
+  text-align: center;
+  margin-bottom: 2rem;
+  transition: 0.3s ease;
+}
+
+/* 🏡 Home button */
+.btn-home {
+  background-color: #506e57;
+  border: none;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-home:hover {
+  background-color: #2f4a36;
+  transform: translateY(-2px);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .success-card {
+    padding: 1.5rem;
+  }
+
+  .premium-banner {
+    flex-direction: column;
+    font-size: 1rem;
+  }
+
+  .banner-controls {
+    flex-direction: column;
+  }
+}
+.success-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+  transition: background-color 0.4s ease;
+  color: #2f3e2f;
+}
+
+/* 🌟 Premium banner at the top */
+.premium-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(90deg, #4d6f54, #7ca57e);
+  color: #ffffff;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 9999; /* increased for safety */
+  animation: slideDown 0.6s ease forwards;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ✖ Close button */
+.close-banner {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.close-banner:hover {
+  transform: scale(1.2);
+  color: #d8ffd6;
+}
+
+/* 🎞️ Slide-down animation */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 💳 Success card */
+.success-card {
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  max-width: 600px;
+  width: 100%;
+  margin-top: 5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.success-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 🎉 Headings and text */
+.title {
+  color: #324d3b;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.message {
+  color: #4f5d4f;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+/* 🌿 Features section */
+.features-section {
+  background-color: #f5f0e6;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e6dccf;
+  text-align: left;
+}
+
+.features-section h2 {
+  color: #324d3b;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.features-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-section li {
+  padding: 0.4rem 0;
+  color: #4f5d4f;
+  font-size: 0.95rem;
+}
+
+/* 🧩 Customization section */
+.customization-section {
+  background-color: #f9f9f7;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.customization-section h3 {
+  color: #324d3b;
+  margin-bottom: 1rem;
+}
+
+.control {
+  margin-bottom: 1rem;
+}
+
+.control label {
+  font-weight: 600;
+  color: #324d3b;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* 🎨 Theme palette buttons */
+.theme-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.theme-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-btn.active {
+  border-color: #324d3b;
+  transform: scale(1.1);
+}
+
+.theme-btn:hover {
+  opacity: 0.8;
+}
+
+/* Font selector and inputs */
+select,
+input[type="text"] {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #b0b0b0;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: 0.3s ease;
+}
+
+select:focus,
+input[type="text"]:focus {
+  border-color: #324d3b;
+  box-shadow: 0 0 6px rgba(80, 110, 87, 0.3);
+  outline: none;
+}
+
+/* Banner controls */
+.banner-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-secondary {
+  background-color: #5b7b5a;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #2f4a36;
+}
+
+/* 💬 Preview message */
+.preview-message {
+  background-color: #e8f5e9;
+  border: 1px solid #cde0cf;
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #324d3b;
+  text-align: center;
+  margin-bottom: 2rem;
+  transition: 0.3s ease;
+}
+
+/* 🏡 Home button */
+.btn-home {
+  background-color: #506e57;
+  border: none;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-home:hover {
+  background-color: #2f4a36;
+  transform: translateY(-2px);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .success-card {
+    padding: 1.5rem;
+  }
+
+  .premium-banner {
+    flex-direction: column;
+    font-size: 1rem;
+  }
+
+  .banner-controls {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,141 @@
+
+.auth-page {
+  min-height: 100vh;
+  background: #f5f0e6; /* same warm off-white as the app */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* Card Container */
+.auth-card {
+  background: #ffffff; /* white card for contrast */
+  border-radius: 16px;
+  padding: 40px 35px;
+  max-width: 400px;
+  width: 100%;
+  border: 1px solid #e6dccf; /* subtle beige border */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(80, 110, 87, 0.15); /* soft green-tinted shadow */
+}
+
+/* Headings & Subtext */
+.auth-card h2 {
+  color: #324d3b; /* deep green text */
+  margin-bottom: 10px;
+}
+
+.auth-subtext {
+  color: #5f6e5f; /* muted green-gray */
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Form Layout */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+.auth-card input {
+  padding: 12px;
+  border: 1.5px solid #c9c9c9;
+  border-radius: 10px;
+  background: #fafaf8;
+  outline: none;
+  font-size: 15px;
+  color: #2f3e2f;
+  transition: 0.3s ease;
+}
+
+.auth-card input:focus {
+  border-color: #506e57; /* soft forest green border */
+  box-shadow: 0 0 6px rgba(80, 110, 87, 0.3);
+  background: #ffffff;
+}
+
+/* Submit Button */
+.auth-card button {
+  background-color: #5b7b5a; /* deep green */
+  border: none;
+  padding: 12px;
+  color: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.auth-card button:hover {
+  background-color: #2f4a36; /* darker green on hover */
+  transform: translateY(-2px);
+}
+
+/* Google Button */
+.google-btn {
+  background: #ffffff;
+  border: 1.5px solid #b7d4ac; /* soft green border */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: 500;
+  color: #324d3b;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.google-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.google-btn:hover {
+  background-color: #e8f5e9; /* light mint hover */
+}
+
+/* Divider Text */
+.or-text {
+  color: #5f6e5f;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+/* Toggle Signup/Login */
+.toggle-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #5f6e5f;
+}
+
+.toggle-link {
+  color: #5b7b5a; /* green accent link */
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.toggle-link:hover {
+  text-decoration: underline;
+  color: #2f4a36;
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+}

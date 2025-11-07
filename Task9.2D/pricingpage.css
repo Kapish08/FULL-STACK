@@ -1,0 +1,90 @@
+.pricing-page {
+  background: #f9f9f9; /* light grey background */
+  min-height: 100vh;
+  padding: 50px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.title {
+  color: #000000; /* black */
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555555; /* medium grey */
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  background: #ffffff; /* white card */
+  border-radius: 20px;
+  width: 300px;
+  padding: 30px;
+  border: 2px solid #dcdcdc; /* light grey border */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08); /* subtle shadow */
+  transition: 0.3s ease;
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.plan-card h2 {
+  color: #111111; /* dark text for headings */
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000000; /* black for price */
+  margin-bottom: 20px;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.plan-card li {
+  color: #444444; /* medium-dark grey */
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.btn-disabled {
+  background: #e0e0e0; /* light grey */
+  border: none;
+  color: #777777; /* medium grey text */
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: not-allowed;
+}
+
+.btn-subscribe {
+  background: #000000; /* black button */
+  border: none;
+  color: #ffffff; /* white text */
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-subscribe:hover {
+  background: #333333; /* dark grey hover */
+}
